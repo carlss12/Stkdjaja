@@ -1,15 +1,15 @@
 {
-  "name": "Stella TV",
-  "version": "1.0.0",
+  "name": "Sukiluna",
+  "version": "1.0.1",
   "scrapers": [
     {
-      "id": "stellatv",
-      "name": "Stella TV",
+      "id": "sukiluna",
+      "name": "Sukiluna",
       "description": "Películas y series",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "YxhelZvl (adaptado a Nuvio)",
       "supportedTypes": ["movie", "tv"],
-      "filename": "providers/stellatv.js",
+      "filename": "providers/sukiluna.js",
       "enabled": true,
       "formats": ["m3u8"],
       "contentLanguage": ["es"]
